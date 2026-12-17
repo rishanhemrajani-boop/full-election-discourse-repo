@@ -1,0 +1,306 @@
+{
+  "model": "frozen GloVe mean pooling + MLP",
+  "labels": [
+    "candidate_party_character",
+    "policy_issue",
+    "campaign_horse_race",
+    "election_process_integrity"
+  ],
+  "data": "/Users/rishan/Downloads/2026-12-12-labeled-splits.csv",
+  "glove_path": "/Users/rishan/Downloads/classify/glove.6B.50d.small.txt",
+  "split_column": "split_random",
+  "exclude_review": false,
+  "embedding_dim": 50,
+  "loaded_embeddings": 5699,
+  "candidate_vocabulary_size": 6617,
+  "device": "mps",
+  "hyperparameters": {
+    "hidden_dim": 128,
+    "num_hidden_layers": 3,
+    "dropout": 0.3,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 50,
+    "patience": 5,
+    "seed": 2270,
+    "class_weights": {
+      "candidate_party_character": 0.5279187560081482,
+      "policy_issue": 1.0558375120162964,
+      "campaign_horse_race": 1.106382966041565,
+      "election_process_integrity": 3.9245283603668213
+    }
+  },
+  "best_epoch": 9,
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3704776855615468,
+      "val_accuracy": 0.5526315789473685,
+      "val_macro_f1": 0.41099086787015854
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2839408562733576,
+      "val_accuracy": 0.583732057416268,
+      "val_macro_f1": 0.4621556793074624
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0904398468824534,
+      "val_accuracy": 0.6028708133971292,
+      "val_macro_f1": 0.5234527409249944
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9536274327681615,
+      "val_accuracy": 0.6363636363636364,
+      "val_macro_f1": 0.5933955906552155
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8817197863872235,
+      "val_accuracy": 0.6028708133971292,
+      "val_macro_f1": 0.5365078774798849
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8415505484892771,
+      "val_accuracy": 0.6244019138755981,
+      "val_macro_f1": 0.5793554622152072
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7872744156764104,
+      "val_accuracy": 0.6291866028708134,
+      "val_macro_f1": 0.5846041881238255
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7282914175437047,
+      "val_accuracy": 0.65311004784689,
+      "val_macro_f1": 0.5947373848557118
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6747363347273606,
+      "val_accuracy": 0.6626794258373205,
+      "val_macro_f1": 0.6091175759212885
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6534786717249796,
+      "val_accuracy": 0.6411483253588517,
+      "val_macro_f1": 0.5935897010397932
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6110266733628053,
+      "val_accuracy": 0.6411483253588517,
+      "val_macro_f1": 0.5830165564476515
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.6027390578618417,
+      "val_accuracy": 0.645933014354067,
+      "val_macro_f1": 0.5661025754421741
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.5791563471922507,
+      "val_accuracy": 0.6411483253588517,
+      "val_macro_f1": 0.5814700166416344
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.5175831065728114,
+      "val_accuracy": 0.6602870813397129,
+      "val_macro_f1": 0.6022734696875918
+    }
+  ],
+  "metrics": {
+    "train": {
+      "accuracy": 0.7536057692307693,
+      "macro_f1": 0.7630025334987468,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.8171091445427728,
+          "recall": 0.7030456852791879,
+          "f1": 0.7557980900409277,
+          "support": 394
+        },
+        "policy_issue": {
+          "precision": 0.7464114832535885,
+          "recall": 0.7918781725888325,
+          "f1": 0.7684729064039408,
+          "support": 197
+        },
+        "campaign_horse_race": {
+          "precision": 0.6712962962962963,
+          "recall": 0.7712765957446809,
+          "f1": 0.7178217821782178,
+          "support": 188
+        },
+        "election_process_integrity": {
+          "precision": 0.7205882352941176,
+          "recall": 0.9245283018867925,
+          "f1": 0.8099173553719008,
+          "support": 53
+        }
+      },
+      "confusion_matrix": [
+        [
+          277,
+          44,
+          60,
+          13
+        ],
+        [
+          31,
+          156,
+          8,
+          2
+        ],
+        [
+          30,
+          9,
+          145,
+          4
+        ],
+        [
+          1,
+          0,
+          3,
+          49
+        ]
+      ],
+      "embedding_coverage": {
+        "token_coverage": 0.9572480056415003,
+        "oov_token_rate": 0.042751994358499745,
+        "zero_vector_posts": 0
+      }
+    },
+    "val": {
+      "accuracy": 0.6626794258373205,
+      "macro_f1": 0.6091175759212885,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.7486910994764397,
+          "recall": 0.7222222222222222,
+          "f1": 0.7352185089974294,
+          "support": 198
+        },
+        "policy_issue": {
+          "precision": 0.64,
+          "recall": 0.6464646464646465,
+          "f1": 0.6432160804020101,
+          "support": 99
+        },
+        "campaign_horse_race": {
+          "precision": 0.5816326530612245,
+          "recall": 0.6063829787234043,
+          "f1": 0.5937500000000001,
+          "support": 94
+        },
+        "election_process_integrity": {
+          "precision": 0.4482758620689655,
+          "recall": 0.48148148148148145,
+          "f1": 0.4642857142857143,
+          "support": 27
+        }
+      },
+      "confusion_matrix": [
+        [
+          143,
+          22,
+          27,
+          6
+        ],
+        [
+          23,
+          64,
+          10,
+          2
+        ],
+        [
+          21,
+          8,
+          57,
+          8
+        ],
+        [
+          4,
+          6,
+          4,
+          13
+        ]
+      ],
+      "embedding_coverage": {
+        "token_coverage": 0.954167419996384,
+        "oov_token_rate": 0.04583258000361601,
+        "zero_vector_posts": 0
+      }
+    },
+    "test": {
+      "accuracy": 0.6226851851851852,
+      "macro_f1": 0.5581650849817159,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.7417582417582418,
+          "recall": 0.6617647058823529,
+          "f1": 0.6994818652849741,
+          "support": 204
+        },
+        "policy_issue": {
+          "precision": 0.6448598130841121,
+          "recall": 0.6699029126213593,
+          "f1": 0.6571428571428571,
+          "support": 103
+        },
+        "campaign_horse_race": {
+          "precision": 0.5,
+          "recall": 0.5567010309278351,
+          "f1": 0.526829268292683,
+          "support": 97
+        },
+        "election_process_integrity": {
+          "precision": 0.3142857142857143,
+          "recall": 0.39285714285714285,
+          "f1": 0.34920634920634924,
+          "support": 28
+        }
+      },
+      "confusion_matrix": [
+        [
+          135,
+          25,
+          35,
+          9
+        ],
+        [
+          19,
+          69,
+          13,
+          2
+        ],
+        [
+          24,
+          6,
+          54,
+          13
+        ],
+        [
+          4,
+          7,
+          6,
+          11
+        ]
+      ],
+      "embedding_coverage": {
+        "token_coverage": 0.9572174778210762,
+        "oov_token_rate": 0.042782522178923754,
+        "zero_vector_posts": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "model": "majority-class baseline",
+  "data": "/Users/rishan/Downloads/2026-12-12-labeled-splits.csv",
+  "split_column": "split_time",
+  "exclude_review": false,
+  "majority_label": "candidate_party_character",
+  "training_label_counts": {
+    "candidate_party_character": 419,
+    "policy_issue": 172,
+    "campaign_horse_race": 195,
+    "election_process_integrity": 46
+  },
+  "metrics": {
+    "train": {
+      "accuracy": 0.5036057692307693,
+      "macro_f1": 0.16746602717825743,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.5036057692307693,
+          "recall": 1.0,
+          "f1": 0.6698641087130297,
+          "support": 419
+        },
+        "policy_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 172
+        },
+        "campaign_horse_race": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 195
+        },
+        "election_process_integrity": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 46
+        }
+      },
+      "confusion_matrix": [
+        [
+          419,
+          0,
+          0,
+          0
+        ],
+        [
+          172,
+          0,
+          0,
+          0
+        ],
+        [
+          195,
+          0,
+          0,
+          0
+        ],
+        [
+          46,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "val": {
+      "accuracy": 0.4665071770334928,
+      "macro_f1": 0.15905383360522024,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.4665071770334928,
+          "recall": 1.0,
+          "f1": 0.636215334420881,
+          "support": 195
+        },
+        "policy_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 110
+        },
+        "campaign_horse_race": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 88
+        },
+        "election_process_integrity": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 25
+        }
+      },
+      "confusion_matrix": [
+        [
+          195,
+          0,
+          0,
+          0
+        ],
+        [
+          110,
+          0,
+          0,
+          0
+        ],
+        [
+          88,
+          0,
+          0,
+          0
+        ],
+        [
+          25,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "test": {
+      "accuracy": 0.4212962962962963,
+      "macro_f1": 0.14820846905537458,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.4212962962962963,
+          "recall": 1.0,
+          "f1": 0.5928338762214983,
+          "support": 182
+        },
+        "policy_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 117
+        },
+        "campaign_horse_race": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 96
+        },
+        "election_process_integrity": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 37
+        }
+      },
+      "confusion_matrix": [
+        [
+          182,
+          0,
+          0,
+          0
+        ],
+        [
+          117,
+          0,
+          0,
+          0
+        ],
+        [
+          96,
+          0,
+          0,
+          0
+        ],
+        [
+          37,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

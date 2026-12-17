@@ -1,0 +1,9 @@
+model,experiment,test_accuracy,test_macro_f1
+majority_class,chronological,0.421296,0.148208
+multinomial_naive_bayes,chronological,0.520833,0.463974
+glove_mean_pooling_mlp,chronological,0.606481,0.586708
+fine_tuned_bert,chronological,0.643519,0.609349
+majority_class,random_control,0.472222,0.160377
+multinomial_naive_bayes,random_control,0.627315,0.537808
+glove_mean_pooling_mlp,random_control,0.622685,0.558165
+fine_tuned_bert,random_control,0.608796,0.546290

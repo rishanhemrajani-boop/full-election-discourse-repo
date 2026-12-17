@@ -1,0 +1,31 @@
+{
+  "model": "fine-tuned bert-base-uncased",
+  "split_column": "split_time",
+  "experiment": "chronological temporal-generalization evaluation",
+  "label_order": [
+    "candidate_party_character",
+    "policy_issue",
+    "campaign_horse_race",
+    "election_process_integrity"
+  ],
+  "configuration": {
+    "max_length": 128,
+    "training_batch_size": 16,
+    "evaluation_batch_size": 32,
+    "maximum_epochs": 5,
+    "selection_metric": "validation macro F1",
+    "best_epoch": 3,
+    "seed": 2270
+  },
+  "test": {
+    "accuracy": 0.6435185185185185,
+    "macro_f1": 0.609349,
+    "confusion_matrix": [
+      [135, 23, 19, 5],
+      [27, 80, 7, 3],
+      [38, 3, 40, 15],
+      [6, 2, 6, 23]
+    ]
+  },
+  "source": "Saved Colab run; see notebooks/bert_finetuning_colab.ipynb."
+}

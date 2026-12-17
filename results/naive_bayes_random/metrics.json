@@ -1,0 +1,209 @@
+{
+  "model": "multinomial Naive Bayes bag-of-words",
+  "labels": [
+    "candidate_party_character",
+    "policy_issue",
+    "campaign_horse_race",
+    "election_process_integrity"
+  ],
+  "data": "/Users/rishan/Downloads/2026-12-12-labeled-splits.csv",
+  "split_column": "split_random",
+  "alpha": 0.1,
+  "exclude_review": false,
+  "vocabulary_size": 4344,
+  "training_document_counts": {
+    "candidate_party_character": 394,
+    "policy_issue": 197,
+    "campaign_horse_race": 188,
+    "election_process_integrity": 53
+  },
+  "training_token_counts": {
+    "candidate_party_character": 9608,
+    "policy_issue": 6451,
+    "campaign_horse_race": 4968,
+    "election_process_integrity": 1662
+  },
+  "method": {
+    "document_representation": "bag of words",
+    "class_prior": "P(class) estimated from training-document frequency",
+    "likelihood": "add-alpha smoothed P(word | class) from training token counts",
+    "decision_rule": "argmax class of log P(class) + sum token-count * log P(word | class)",
+    "unknown_test_words": "ignored"
+  },
+  "metrics": {
+    "train": {
+      "accuracy": 0.9975961538461539,
+      "macro_f1": 0.9980678263185985,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 1.0,
+          "recall": 0.9949238578680203,
+          "f1": 0.9974554707379135,
+          "support": 394
+        },
+        "policy_issue": {
+          "precision": 0.9949494949494949,
+          "recall": 1.0,
+          "f1": 0.9974683544303797,
+          "support": 197
+        },
+        "campaign_horse_race": {
+          "precision": 0.9947089947089947,
+          "recall": 1.0,
+          "f1": 0.9973474801061007,
+          "support": 188
+        },
+        "election_process_integrity": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 53
+        }
+      },
+      "confusion_matrix": [
+        [
+          392,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          197,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          188,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          53
+        ]
+      ],
+      "known_token_coverage": 1.0,
+      "ignored_unknown_token_rate": 0.0
+    },
+    "val": {
+      "accuracy": 0.6220095693779905,
+      "macro_f1": 0.5348368836773194,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.6623931623931624,
+          "recall": 0.7828282828282829,
+          "f1": 0.7175925925925927,
+          "support": 198
+        },
+        "policy_issue": {
+          "precision": 0.5697674418604651,
+          "recall": 0.494949494949495,
+          "f1": 0.5297297297297298,
+          "support": 99
+        },
+        "campaign_horse_race": {
+          "precision": 0.5833333333333334,
+          "recall": 0.5212765957446809,
+          "f1": 0.5505617977528091,
+          "support": 94
+        },
+        "election_process_integrity": {
+          "precision": 0.5,
+          "recall": 0.25925925925925924,
+          "f1": 0.3414634146341463,
+          "support": 27
+        }
+      },
+      "confusion_matrix": [
+        [
+          155,
+          21,
+          22,
+          0
+        ],
+        [
+          39,
+          49,
+          7,
+          4
+        ],
+        [
+          32,
+          10,
+          49,
+          3
+        ],
+        [
+          8,
+          6,
+          6,
+          7
+        ]
+      ],
+      "known_token_coverage": 0.8747966009763153,
+      "ignored_unknown_token_rate": 0.1252033990236847
+    },
+    "test": {
+      "accuracy": 0.6273148148148148,
+      "macro_f1": 0.5378082784580027,
+      "per_class": {
+        "candidate_party_character": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7352941176470589,
+          "f1": 0.6993006993006994,
+          "support": 204
+        },
+        "policy_issue": {
+          "precision": 0.6421052631578947,
+          "recall": 0.5922330097087378,
+          "f1": 0.6161616161616161,
+          "support": 103
+        },
+        "campaign_horse_race": {
+          "precision": 0.5567010309278351,
+          "recall": 0.5567010309278351,
+          "f1": 0.5567010309278351,
+          "support": 97
+        },
+        "election_process_integrity": {
+          "precision": 0.4,
+          "recall": 0.21428571428571427,
+          "f1": 0.27906976744186046,
+          "support": 28
+        }
+      },
+      "confusion_matrix": [
+        [
+          150,
+          20,
+          30,
+          4
+        ],
+        [
+          34,
+          61,
+          5,
+          3
+        ],
+        [
+          33,
+          8,
+          54,
+          2
+        ],
+        [
+          8,
+          6,
+          8,
+          6
+        ]
+      ],
+      "known_token_coverage": 0.8825967996020231,
+      "ignored_unknown_token_rate": 0.11740320039797691
+    }
+  }
+}

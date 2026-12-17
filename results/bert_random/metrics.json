@@ -1,0 +1,31 @@
+{
+  "model": "fine-tuned bert-base-uncased",
+  "split_column": "split_random",
+  "experiment": "stratified random-split control",
+  "label_order": [
+    "candidate_party_character",
+    "policy_issue",
+    "campaign_horse_race",
+    "election_process_integrity"
+  ],
+  "configuration": {
+    "max_length": 128,
+    "training_batch_size": 16,
+    "evaluation_batch_size": 32,
+    "maximum_epochs": 5,
+    "selection_metric": "validation macro F1",
+    "best_epoch": 4,
+    "seed": 2270
+  },
+  "test": {
+    "accuracy": 0.6087962962962963,
+    "macro_f1": 0.5462897044980889,
+    "confusion_matrix": [
+      [132, 36, 29, 7],
+      [16, 75, 5, 7],
+      [24, 3, 41, 29],
+      [4, 5, 4, 15]
+    ]
+  },
+  "source": "Saved Colab run; see notebooks/bert_finetuning_colab.ipynb."
+}
